@@ -1,0 +1,30 @@
+.timeline {
+  position: relative;
+}
+
+.timeline::before {
+  content: '';
+  position: absolute;
+  left: 20rpx;
+  top: 20rpx;
+  bottom: 20rpx;
+  width: 2rpx;
+  background: #ceb38a;
+}
+
+.timeline-item {
+  position: relative;
+  margin-left: 20rpx;
+  padding-left: 30rpx;
+}
+
+.dot {
+  position: absolute;
+  left: -10rpx;
+  top: 36rpx;
+  width: 18rpx;
+  height: 18rpx;
+  border-radius: 50%;
+  background: #b48751;
+  border: 2rpx solid #f8f1e5;
+}

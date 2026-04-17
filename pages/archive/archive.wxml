@@ -1,0 +1,13 @@
+<view class="container">
+  <page-hero title="档案库" subtitle="将历史资料转化为可浏览、可查询的数字档案" />
+
+  <view class="list-wrap">
+    <entry-card
+      wx:for="{{entries}}"
+      wx:key="title"
+      title="{{item.title}}"
+      desc="{{item.desc}}"
+      route="{{item.route}}"
+    />
+  </view>
+</view>

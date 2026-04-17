@@ -1,0 +1,19 @@
+<view class="container">
+  <page-hero title="地图导览" subtitle="沿着街区点位，进入报馆街的空间叙事" />
+
+  <view class="card map-box">
+    <view class="map-title">地图展示占位区</view>
+    <view class="map-canvas">
+      <view wx:for="{{fakeMarks}}" wx:key="text" class="mark" style="left: {{item.left}}; top: {{item.top}};">{{item.text}}</view>
+    </view>
+  </view>
+
+  <view class="panel">
+    <view class="section-title">点位列表</view>
+    <view wx:for="{{sites}}" wx:key="id" class="card pressable" bindtap="goDetail" data-id="{{item.id}}">
+      <view class="item-title">{{item.name}}</view>
+      <view class="section-subtitle">{{item.intro}}</view>
+      <view class="btn-text">查看点位详情 →</view>
+    </view>
+  </view>
+</view>

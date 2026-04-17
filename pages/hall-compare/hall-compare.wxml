@@ -1,0 +1,9 @@
+<view class="container">
+  <page-hero title="旧址与今昔" subtitle="从现状照片到数字复原，重新观察报馆街的空间记忆" />
+
+  <view wx:for="{{modules}}" wx:key="*this" class="card">
+    <view class="section-title">{{item}}</view>
+    <view class="image-placeholder">{{item}}图片/图版占位</view>
+    <view class="section-subtitle">后续可替换为真实照片、历史图像及AI辅助复原图。</view>
+  </view>
+</view>

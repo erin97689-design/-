@@ -1,0 +1,7 @@
+<view class="container">
+  <page-hero title="报馆街是什么" subtitle="一条街巷中的报业遗迹与城市记忆" />
+  <view class="card" wx:for="{{sections}}" wx:key="title">
+    <view class="section-title">{{item.title}}</view>
+    <view class="section-subtitle">{{item.desc}}</view>
+  </view>
+</view>

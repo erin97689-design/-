@@ -1,0 +1,16 @@
+<view class="container">
+  <page-hero
+    title="数字展厅"
+    desc="以主题展陈的方式，梳理报馆街的历史脉络、报业发展与空间记忆。"
+  />
+
+  <view class="list-wrap">
+    <entry-card
+      wx:for="{{exhibitionEntries}}"
+      wx:key="id"
+      title="{{item.title}}"
+      desc="{{item.desc}}"
+      route="{{item.route}}"
+    />
+  </view>
+</view>

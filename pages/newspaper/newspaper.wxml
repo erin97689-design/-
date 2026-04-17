@@ -1,0 +1,15 @@
+<view class="container">
+  <page-hero
+    title="报刊档案"
+    desc="以报刊为线索，梳理其创办背景、空间关联与历史价值。"
+  />
+
+  <view wx:for="{{newspapers}}" wx:key="name" class="card">
+    <view class="section-title">{{item.name}}</view>
+    <view class="section-subtitle"><text class="tag">创办时间</text>{{item.founded}}</view>
+    <view class="section-subtitle"><text class="tag">相关人物</text>{{item.people}}</view>
+    <view class="section-subtitle"><text class="tag">基本介绍</text>{{item.intro}}</view>
+    <view class="section-subtitle"><text class="tag">与报馆街关系</text>{{item.relation}}</view>
+    <view class="section-subtitle"><text class="tag">历史意义</text>{{item.value}}</view>
+  </view>
+</view>

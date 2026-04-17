@@ -1,0 +1,5 @@
+<view class="entry-card card pressable" bindtap="handleTap">
+  <view class="entry-title">{{title}}</view>
+  <view class="entry-desc">{{desc}}</view>
+  <view class="btn-text">进入查看 →</view>
+</view>

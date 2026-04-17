@@ -1,0 +1,25 @@
+.quick-item {
+  min-height: 160rpx;
+  margin-bottom: 0;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.quick-title {
+  font-size: 30rpx;
+  color: #5d3e23;
+  font-weight: 700;
+  line-height: 1.5;
+}
+
+.recommend-item {
+  margin-bottom: 16rpx;
+}
+
+.recommend-title {
+  margin-top: 10rpx;
+  color: #5f4126;
+  font-size: 28rpx;
+  line-height: 1.6;
+}

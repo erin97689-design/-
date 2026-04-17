@@ -1,0 +1,15 @@
+<view class="container">
+  <page-hero
+    title="报人档案"
+    desc="以人物为索引，回望报馆街背后的新闻实践者与传播参与者。"
+  />
+
+  <view wx:for="{{figures}}" wx:key="name" class="card">
+    <view class="section-title">{{item.name}}</view>
+    <view class="section-subtitle"><text class="tag">身份</text>{{item.role}}</view>
+    <view class="section-subtitle"><text class="tag">活动时期</text>{{item.period}}</view>
+    <view class="section-subtitle"><text class="tag">相关报刊</text>{{item.newspaper}}</view>
+    <view class="section-subtitle"><text class="tag">主要经历</text>{{item.story}}</view>
+    <view class="section-subtitle"><text class="tag">历史贡献</text>{{item.contribution}}</view>
+  </view>
+</view>

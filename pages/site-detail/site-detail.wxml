@@ -1,0 +1,15 @@
+<view class="container" wx:if="{{detail}}">
+  <view class="card cover-block">
+    <view class="image-placeholder">{{detail.name}} 顶部大图占位</view>
+  </view>
+
+  <view class="card">
+    <view class="section-title">{{detail.name}}｜历史点位详情</view>
+  </view>
+
+  <view class="card"><view class="section-title">点位简介</view><view class="section-subtitle">{{detail.intro}}</view></view>
+  <view class="card"><view class="section-title">历史关联</view><view class="section-subtitle">{{detail.relation}}</view></view>
+  <view class="card"><view class="section-title">现状照片</view><view class="section-subtitle">{{detail.photo}}</view></view>
+  <view class="card"><view class="section-title">复原参考</view><view class="section-subtitle">{{detail.restore}}</view></view>
+  <view class="card"><view class="section-title">资料说明</view><view class="section-subtitle">{{detail.source}}</view></view>
+</view>

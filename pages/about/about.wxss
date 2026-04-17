@@ -1,0 +1,5 @@
+.note {
+  margin-top: 12rpx;
+  padding-top: 12rpx;
+  border-top: 1px dashed #cfb592;
+}

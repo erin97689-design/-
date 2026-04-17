@@ -1,0 +1,39 @@
+.map-title {
+  font-size: 28rpx;
+  color: #5f4228;
+  margin-bottom: 16rpx;
+}
+
+.map-canvas {
+  position: relative;
+  height: 360rpx;
+  border-radius: 14rpx;
+  background: repeating-linear-gradient(
+    45deg,
+    #f1e5cf,
+    #f1e5cf 16rpx,
+    #f7efdf 16rpx,
+    #f7efdf 32rpx
+  );
+  border: 1px dashed #c9ab7f;
+}
+
+.mark {
+  position: absolute;
+  width: 40rpx;
+  height: 40rpx;
+  border-radius: 50%;
+  background: #936036;
+  color: #fff3de;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 22rpx;
+}
+
+.item-title {
+  color: #5f3e23;
+  font-size: 30rpx;
+  margin-bottom: 8rpx;
+  font-weight: 700;
+}

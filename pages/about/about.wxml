@@ -1,0 +1,31 @@
+<view class="container">
+  <page-hero title="关于展馆" subtitle="了解这个数字博物馆如何被构建" />
+
+  <view class="card">
+    <view class="section-title">项目介绍</view>
+    <view class="section-subtitle">
+      本项目以报馆街历史文化为核心，通过数字展陈方式整合街区空间、报刊档案与人物叙事，构建公众可访问的线上博物馆原型。
+    </view>
+  </view>
+
+  <view class="card">
+    <view class="section-title">制作方法</view>
+    <view class="section-subtitle">1. 历史资料整理</view>
+    <view class="section-subtitle">2. 旧址调研</view>
+    <view class="section-subtitle">3. AI辅助视觉生成</view>
+    <view class="section-subtitle">4. 人工核查修正</view>
+    <view class="section-subtitle note">
+      本展馆中的部分视觉内容由AI辅助生成，并依据公开史料、街区信息与人工核查进行修正，以增强历史表达的可视化效果。
+    </view>
+  </view>
+
+  <view class="card">
+    <view class="section-title">团队信息</view>
+    <view class="section-subtitle">策展与研究：报馆街数字博物馆项目组（示意）</view>
+  </view>
+
+  <view class="card">
+    <view class="section-title">留言反馈</view>
+    <view class="section-subtitle">欢迎后续接入表单或客服组件，收集观众建议与史料线索。</view>
+  </view>
+</view>

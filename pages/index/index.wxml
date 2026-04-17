@@ -1,0 +1,42 @@
+<view class="container">
+  <page-hero
+    title="报馆街数字博物馆"
+    subtitle="近代广州报业与城市记忆线上展馆"
+    desc="从街巷旧址到报刊档案，从历史文献到数字复原，在这里重新走近报馆街的时代回声。"
+  />
+
+  <view class="panel">
+    <view class="section-title">快捷入口</view>
+    <view class="grid-2">
+      <view
+        wx:for="{{quickEntries}}"
+        wx:key="title"
+        class="quick-item card pressable"
+        bindtap="goPage"
+        data-route="{{item.route}}"
+      >
+        <view class="quick-title">{{item.title}}</view>
+        <view class="btn-text">立即进入 →</view>
+      </view>
+    </view>
+  </view>
+
+  <view class="panel">
+    <view class="section-title">推荐内容</view>
+    <view
+      wx:for="{{recommendedTopics}}"
+      wx:key="*this"
+      class="recommend-item card"
+    >
+      <text class="tag">专题推荐</text>
+      <view class="recommend-title">{{item}}</view>
+    </view>
+  </view>
+
+  <view class="panel">
+    <view class="section-title">展馆简介</view>
+    <view class="section-subtitle">
+      报馆街数字博物馆以街区历史、报业档案与空间记忆为线索，尝试构建可持续更新的线上展陈系统，服务公众阅读与城市文化传播。
+    </view>
+  </view>
+</view>

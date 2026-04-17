@@ -1,0 +1,6 @@
+<view class="hero card">
+  <view class="hero-stamp">数字展馆</view>
+  <view class="hero-title">{{title}}</view>
+  <view wx:if="{{subtitle}}" class="hero-subtitle">{{subtitle}}</view>
+  <view wx:if="{{desc}}" class="hero-desc">{{desc}}</view>
+</view>

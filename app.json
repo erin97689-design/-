@@ -1,0 +1,29 @@
+{
+  "pages": [
+    "pages/index/index",
+    "pages/exhibition/exhibition",
+    "pages/hall-intro/hall-intro",
+    "pages/hall-history/hall-history",
+    "pages/hall-people/hall-people",
+    "pages/hall-compare/hall-compare",
+    "pages/map/map",
+    "pages/site-detail/site-detail",
+    "pages/archive/archive",
+    "pages/newspaper/newspaper",
+    "pages/figure/figure",
+    "pages/about/about"
+  ],
+  "window": {
+    "navigationBarTitleText": "报馆街数字博物馆",
+    "navigationBarBackgroundColor": "#f6efe3",
+    "navigationBarTextStyle": "black",
+    "backgroundColor": "#f6efe3",
+    "backgroundTextStyle": "dark"
+  },
+  "style": "v2",
+  "sitemapLocation": "sitemap.json",
+  "usingComponents": {
+    "page-hero": "/components/page-hero/page-hero",
+    "entry-card": "/components/entry-card/entry-card"
+  }
+}

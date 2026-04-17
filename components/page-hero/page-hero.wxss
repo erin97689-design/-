@@ -1,0 +1,46 @@
+.hero {
+  position: relative;
+  border-top: 4rpx solid #b28b58;
+  overflow: hidden;
+}
+
+.hero::after {
+  content: '';
+  position: absolute;
+  right: -24rpx;
+  top: -24rpx;
+  width: 150rpx;
+  height: 150rpx;
+  border: 1px solid rgba(178, 139, 88, 0.26);
+  border-radius: 50%;
+}
+
+.hero-stamp {
+  display: inline-block;
+  padding: 4rpx 14rpx;
+  border: 1px solid #caa979;
+  color: #835830;
+  border-radius: 8rpx;
+  font-size: 20rpx;
+  letter-spacing: 2rpx;
+  margin-bottom: 16rpx;
+}
+
+.hero-title {
+  font-size: 44rpx;
+  font-weight: 700;
+  color: #4d2f1d;
+}
+
+.hero-subtitle {
+  margin-top: 10rpx;
+  font-size: 26rpx;
+  color: #6f5035;
+}
+
+.hero-desc {
+  margin-top: 14rpx;
+  font-size: 25rpx;
+  color: #825f40;
+  line-height: 1.7;
+}

@@ -1,0 +1,13 @@
+<view class="container">
+  <page-hero title="报馆与报人" subtitle="在街区空间中寻找报刊与人物的历史坐标" />
+
+  <view class="panel">
+    <view class="section-title">重要报馆</view>
+    <view wx:for="{{organizations}}" wx:key="*this" class="card">{{item}}</view>
+  </view>
+
+  <view class="panel">
+    <view class="section-title">重要报人</view>
+    <view wx:for="{{people}}" wx:key="*this" class="card">{{item}}</view>
+  </view>
+</view>

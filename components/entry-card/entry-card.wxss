@@ -1,0 +1,18 @@
+.entry-card {
+  margin-bottom: 0;
+}
+
+.entry-title {
+  font-size: 30rpx;
+  color: #593a22;
+  font-weight: 700;
+  margin-bottom: 8rpx;
+}
+
+.entry-desc {
+  min-height: 74rpx;
+  color: #83684a;
+  font-size: 24rpx;
+  line-height: 1.6;
+  margin-bottom: 16rpx;
+}

@@ -1,0 +1,12 @@
+<view class="container">
+  <page-hero title="报业变迁" subtitle="报馆街与近代广州报业发展的历史轨迹" />
+  <view class="timeline">
+    <view wx:for="{{timeline}}" wx:key="stage" class="timeline-item card">
+      <view class="dot"></view>
+      <view class="timeline-content">
+        <view class="section-title">{{item.stage}}</view>
+        <view class="section-subtitle">{{item.text}}</view>
+      </view>
+    </view>
+  </view>
+</view>
